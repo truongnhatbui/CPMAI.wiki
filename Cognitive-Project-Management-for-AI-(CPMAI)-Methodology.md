@@ -93,17 +93,17 @@ Data Labeling Needs
 ## Determine Next Steps
 ### List of Possible Actions 
 ### Model iteration Decision
-
-
-
-
-
-Phase VI: Model Operationalization
-Model
-Operationalization Deployment Plan Model operational. plan Model Scaffolding
-Monitoring and Maintenance Monitoring and
-Maintenance Plan Governance Framework
-Produce Final Report Final Report
-Final Presentation
-Review Project
-Experience Documentation
+# Phase VI: Model Operationalization
+## Model Operationalization 
+### Deployment Plan 
+### Model Operational Plan 
+### Model Scaffolding
+## Monitoring and Maintenance 
+### Monitoring and Maintenance Plan 
+### Governance Framework
+## Produce Final Report 
+### Final Report
+### Final Presentation
+## Review Project
+### Experience 
+### Documentation
