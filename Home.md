@@ -7,3 +7,5 @@ Vendor-neutral, data-centric, AI-specific, Iterative methodology for running and
 The Seven Patterns of AI
 
 ![](https://lh3.googleusercontent.com/1FXeY1V_sjXbieN3qXjFOX9Po2oPTRdXd-GjmzXN4ktTdrBgQz_SSebKDALpC3W08cxYwqzujX71hWZJS7a22p_blRWpFll7x_RujMbkhxxcYZKqwXc8wrveqzpXKMXyzb6QgNvpuwrYMABNyQ)
+
+[https://www.pmi.org/blog/seven-patterns-of-ai](The Seven Patterns of AI)
