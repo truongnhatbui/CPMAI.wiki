@@ -1,8 +1,10 @@
-Financial services
+# Financial services
 
 Debt collection: AI can generate the most effective communication and negotiation strategies for debt collection to increase the rate of successful collections. 
 
-Phase I: Business Understanding
+Below is a detailed breakdown of applying the Cognitive Project Management for AI (CPMAI) methodology to the AI debt collection use case during its lifecycle:
+
+## Phase I: Business Understanding
 
 Determine Business Objectives
 
@@ -102,7 +104,7 @@ Initial Assessment of Tools and Techniques:
 
 Use of NLP models for communication and ML models for debtor segmentation.
 
-Phase II: Data Understanding
+## Phase II: Data Understanding
 
 Collect Initial Data
 
@@ -142,7 +144,7 @@ Pre-Trained Models:
 
 Assess existing NLP models for language generation.
 
-Phase III: Data Preparation
+## Phase III: Data Preparation
 
 Select Data
 
@@ -172,7 +174,7 @@ Dataset Description:
 
 Detailed description of final datasets used for modeling.
 
-Phase IV: Data Modeling
+## Phase IV: Data Modeling
 
 Select Modeling Techniques
 
@@ -190,7 +192,7 @@ Assess Model:
 
 Validate the model using accuracy, precision, and recall metrics.
 
-Phase V: Model Evaluation
+## Phase V: Model Evaluation
 
 Evaluate Results:
 
@@ -200,7 +202,7 @@ Review Process:
 
 Validate outcomes with stakeholders and iterate if necessary.
 
-Phase VI: Model Operationalization
+## Phase VI: Model Operationalization
 
 Deployment Plan:
 
